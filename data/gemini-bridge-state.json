@@ -1,0 +1,27 @@
+{
+  "pairingToken": "sifr_br_bf199c47cebbb3c95ea04fe084e6efa32fc2d78e",
+  "pairingTokenCreatedAt": "2026-12-25T15:33:22.827Z",
+  "quotaPaused": false,
+  "suggestedAuthUserIndex": 0,
+  "lastExtensionHeartbeatAt": "2026-12-26T10:33:55.853Z",
+  "lastExtensionLabel": "Chrome Universal Bridge",
+  "logs": [
+    {
+      "at": "2026-12-25T18:59:48.413Z",
+      "level": "info",
+      "message": "تم تحديث محددات واجهة جمناي (معايرة يدوية v2)."
+    },
+    {
+      "at": "2026-12-25T18:59:48.432Z",
+      "level": "info",
+      "message": "تمت استعادة المحددات الافتراضية لجسر جمناي ويب."
+    },
+    {
+      "at": "2026-12-26T18:29:35.696Z",
+      "level": "info",
+      "message": "تم تقطيع شريط اللوحة #1 تلقائياً إلى 3 لوحات منفصلة.",
+      "jobId": "gweb-my4r7j0o-36a1a9"
+    }
+  ],
+  "jobs": []
+}
